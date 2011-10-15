@@ -79,9 +79,8 @@ and doesn't depend on internal structure of nodes. So the corresponding Hoopl pa
 (see `HN.Optimizer.Inbound.passF`) can be made polymorphic in node type similarly to 
 `Compiler.Hoopl.Passes.Dominator.domPass`:
 
-```Haskell
-domPass :: (NonLocal n, Monad m) => FwdPass m n Doms
-```       
+`domPass :: (NonLocal n, Monad m) => FwdPass m n Doms`       
+
 This pass can then be included in HOOPL collection of useful universal passes (see `Compiler.Hoopl.Passes.*`)
 
 The pass doesn't perform any rewrites.
