@@ -180,3 +180,12 @@ extra work:
 * This `@finalSubstitution` is then propagated back down to every subterm.
 * These three values (`@s`, `@taucode> and `@finalSubstitution`) are then used to 
 calculate the 4 attributes mentioned in the previous chapter.
+
+## References
+
+1. Damas, L. M. M. Type Assignment in Programming Languages. PhD
+thesis, University of Edinburgh, 1985 
+
+2. Damas, L., and Milner, R. Principal type schemes for functional
+programs. Proceedings of the 9th Annual Symposium on Principles of
+Programming Languages (January 1982), 207-212
