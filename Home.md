@@ -1,3 +1,3 @@
 Welcome to the HNC wiki!
 
-* [Compiler Design](/kayuri/HNC/wiki/Compiler-Design/)
+* [The HN Compiler Design](/kayuri/HNC/wiki/Compiler-Design/)
