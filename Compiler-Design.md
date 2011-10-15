@@ -2,18 +2,18 @@
 
 ## Cabal Targets
 
-The .cabal file contains 7 targets. 3 for HN:
+The .cabal file contains 7 targets. 4 for HN:
 
 * **spl-hnc** - command line HN compiler. Consists of command-line handler, HN parser, type checker, optimizer and C++ back-end.
 
-* **spl-test-hunit-exe** - standalone executable for main test suite. Mostly tests type checker, optimizer and C++ back-end.
+* **spl-test-hunit** - main test suite designed to be run by `cabal test`. Currently broken (builds but doesn't run).
+
+* **spl-test-hunit-exe** - standalone executable for main test suite. Mostly tests type checker, optimizer and C++ back-end. Will be replaced by `spl-test-hunit` once it's ready.
 
 * **spl-tests-adhoc-hn** - a deprecated test suite for HN. Contains mostly HN parser tests and a few
 basic C++ backend tests. Adhoc means HUnit is not used. Tests should be migrated to the main suite.
 
-And 4 for SPL:
-
-* **spl-test-hunit** - main test suite designed to be run by `cabal test`. Currently broken (builds but doesn't run).
+And 3 for SPL:
 
 * **spli** - "SPL interactive", interpreter and REPL shell for SPL language. Works but deprecated.
 
