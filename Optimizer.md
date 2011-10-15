@@ -5,14 +5,14 @@ The optimizer consists of:
 * Inbound Edges Counter
 * Inliner
 
-## The Facade
+# The Facade
 
 The facade exports single `optimize :: Definition -> Definition` function 
 transforming untyped terms.
 
 Note that the optimizer doesn't support full terms yet - only terms consisting of a single top-level definition.
 
-## The Lifter
+# The Lifter
 
 The lifter (see `HN.Optimizer.WithGraph`) lifts graph transformations to term transformations. 
 It transforms a term to a graph,
