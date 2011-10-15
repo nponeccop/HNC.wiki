@@ -178,5 +178,5 @@ extra work:
 
 * All `@s` are propagated up and composed to create a giant `@finalSubstitution` for whole term. 
 * This `@finalSubstitution` is then propagated back down to every subterm.
-* These three values (`@s`, `@taucode> and `@finalSubstitution`) are then used to 
+* These three values (`@s`, `@tau` and `@finalSubstitution`) are then used to 
 calculate the 4 attributes mentioned in the previous chapter.
