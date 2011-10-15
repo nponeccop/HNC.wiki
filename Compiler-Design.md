@@ -35,12 +35,12 @@ the hardest to implement, so we started from it and now the compiler only suppor
 HN -> CPP scenario, with some rudimentary code for SPL -> CPP scenario.
 
 It consists of:
-
-1. command-line handler
-2. compiler facade (a set of functions used to run parts of the compiler by both HNC and tests)
+p
+1. Command-line handler
+2. Compiler facade (a set of functions used to run parts of the compiler by both HNC and tests)
 3. HN parser
-4. type checker 
-5. optimizer
+4. Type checker 
+5. Optimizer
 6. C++ generator
 7. C++ pretty printer
 
