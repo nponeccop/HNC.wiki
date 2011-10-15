@@ -35,5 +35,6 @@ punctuation, a full polymorphic type inference and genuine C memory model.
 
 
 * [[The HN Compiler Design|Compiler-Design]]
+* [[The Type Checker|Checker]]
 * [[The IR Optimizer|Optimizer]]
 * [[The C++ Generator|Cpp-Generator]]
