@@ -68,12 +68,12 @@ Type inference is mosly contained in:
 
 The terms are represented by HN.Intermediate.Root Haskell type.
 
-    - A term is an ordered collection of definitions.
-    - A definition is a triple of a name, formal arguments and let-in block.
-    - A let-in block is a possibly empty sequence of "lets" followed by a single "in".
-    - A "let" is recursively defined as a definition.
-    - An "in" is an expression.
-    - An expression consists of identifiers, numerals, literals and applications. 
+* A term is an ordered collection of definitions.
+* A definition is a triple of a name, formal arguments and let-in block.
+* A let-in block is a possibly empty sequence of "lets" followed by a single "in".
+* A "let" is recursively defined as a definition.
+* An "in" is an expression.
+* An expression consists of identifiers, numerals, literals and applications. 
 
 A little more formally:
 
