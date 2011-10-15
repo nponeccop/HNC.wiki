@@ -35,7 +35,7 @@ the hardest to implement, so we started from it and now the compiler only suppor
 HN -> CPP scenario, with some rudimentary code for SPL -> CPP scenario.
 
 It consists of:
-p
+
 1. Command-line handler
 2. Compiler facade (a set of functions used to run parts of the compiler by both HNC and tests)
 3. HN parser
