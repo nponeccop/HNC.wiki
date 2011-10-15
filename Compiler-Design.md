@@ -79,13 +79,15 @@ The terms are represented by HN.Intermediate.Root Haskell type.
 
 A little more formally:
 
-    term = definition+
-    definition = name argument* letin
-    letin = let* in
-    let = definition
-    in = expression
-    expression = identifier | application | literal | numeral
-    application = expression expression+
+<code>
+term = definition+
+definition = name argument* letin
+letin = let* in
+let = definition
+in = expression
+expression = identifier | application | literal | numeral
+application = expression expression+
+</code>
 
 Notes:
 
@@ -112,28 +114,33 @@ The rest are either unused or used within SPL.
 * TU is a non-generic type variable
 * TD is an application of a type list to a parametrized type 
 
+<code>
 type = T string
      | TT type type+
      | TV string
      | TU string
      | TD string type+
+</code>
 
 #### Representation of Typed Terms
 
 Typed terms are not represented by a Haskell type but by an attributed grammar over terms.
 
-Each definition in a term has @definitionType, @templateArgs and @contextTemplateArgs local attributes.
+Each definition in a term has <code>@definitionType</code>, <code>@templateArgs</code> and <code>@contextTemplateArgs</code> local attributes.
 
-Each (sub)expression in a term has @templateArguments local attribute.
+Each (sub)expression in a term has <code>@templateArguments</code> local attribute.
 
 They play the following roles generation of C++ variables:
 
+<code>
 @definitionType foo = bar(baz<@templateArguments>(2, "quux"));
+</code>
 
 With C++ functions it is more complex:
 
-Function return type and argument types are extracted from @definitionType (which is always TT for functions)
+Function return type and argument types are extracted from <code>@definitionType</code> (which is always TT for functions)
 
+<code>
 template <@contextTemplateArgs>
 struct foo_impl
 {
@@ -147,9 +154,10 @@ returnType foo(arg0type a, arg1type b)
     local impl;
     ...
 }
+</code>
 
 Note that formal and actual template arguments for foo_impl are textually the same, so
-@contextTemplateArgs is used in two places.
+<code>@contextTemplateArgs</code> is used in two places.
 
 #### Type Inference
 
@@ -164,8 +172,8 @@ for each definition and (sub)expression.
 Since some extra information is required to generate C++ types besides @s and @tau, after
 genuine Damas-Milner-Cardelli inference I do some extra work:
 
-All @s are propagated up and composed to create a giant @finalSubstitution for whole term. 
-This @finalSubstitution is then propagated back down to every subterm.
+All <code>@s</code> are propagated up and composed to create a giant <code>@finalSubstitution</code> for whole term. 
+This <code>@finalSubstitution</code> is then propagated back down to every subterm.
 
-These three values (@s, @tau and @finalSubstitution) are then used to 
+These three values (<code>@s</code>, <code>@tau</code> and <code>@finalSubstitution</code>) are then used to 
 calculate the 4 attributes mentioned in the previous chapter.
