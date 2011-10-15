@@ -140,7 +140,7 @@ With C++ functions it is more complex:
 
 Function return type and argument types are extracted from <code>@definitionType</code> (which is always TT for functions)
 
-<code>
+```
 template <@contextTemplateArgs>
 struct foo_impl
 {
@@ -154,7 +154,7 @@ returnType foo(arg0type a, arg1type b)
     local impl;
     ...
 }
-</code>
+```
 
 Note that formal and actual template arguments for foo_impl are textually the same, so
 <code>@contextTemplateArgs</code> is used in two places.
