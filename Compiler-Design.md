@@ -62,9 +62,9 @@ Type inference is mosly contained in:
 
 * SPL.Types.T - data type for types
 * HN.Intermediate.Root - data type for terms
-* AG\Root.ag - propagates @finalSubstitution and @library down
-* AG\TypeInference.ag - calculates @s, @tau for all subterms and @templateArgs for expressions
-* AG\TemplateArgs.ag - calculates @templateArgs and @contextTemplateArgs for definitions
+* AG\Root.ag - propagates ``@finalSubstitution`` and ``@library`` down
+* AG\TypeInference.ag - calculates ``@s``, ``@tau`` for all subterms and ``@templateArgs`` for expressions
+* AG\TemplateArgs.ag - calculates ``@templateArgs`` and ``@contextTemplateArgs`` for definitions
 
 #### Data Type for Untyped Terms
 
@@ -79,7 +79,7 @@ The terms are represented by HN.Intermediate.Root Haskell type.
 
 A little more formally:
 
-<code>
+```
 term = definition+
 definition = name argument* letin
 letin = let* in
@@ -87,7 +87,7 @@ let = definition
 in = expression
 expression = identifier | application | literal | numeral
 application = expression expression+
-</code>
+```
 
 Notes:
 
@@ -114,31 +114,31 @@ The rest are either unused or used within SPL.
 * TU is a non-generic type variable
 * TD is an application of a type list to a parametrized type 
 
-<code>
+``
 type = T string
      | TT type type+
      | TV string
      | TU string
      | TD string type+
-</code>
+``
 
 #### Representation of Typed Terms
 
 Typed terms are not represented by a Haskell type but by an attributed grammar over terms.
 
-Each definition in a term has <code>@definitionType</code>, <code>@templateArgs</code> and <code>@contextTemplateArgs</code> local attributes.
+Each definition in a term has ``@definitionType``, ``@templateArgs`` and ``@contextTemplateArgs`` local attributes.
 
-Each (sub)expression in a term has <code>@templateArguments</code> local attribute.
+Each (sub)expression in a term has ``@templateArguments`` local attribute.
 
 They play the following roles generation of C++ variables:
 
-<code>
+``
 @definitionType foo = bar(baz<@templateArguments>(2, "quux"));
-</code>
+``
 
 With C++ functions it is more complex:
 
-Function return type and argument types are extracted from <code>@definitionType</code> (which is always TT for functions)
+Function return type and argument types are extracted from ``@definitionType`` (which is always TT for functions)
 
 ```
 template <@contextTemplateArgs>
@@ -157,7 +157,7 @@ returnType foo(arg0type a, arg1type b)
 ```
 
 Note that formal and actual template arguments for foo_impl are textually the same, so
-<code>@contextTemplateArgs</code> is used in two places.
+``@contextTemplateArgs`` is used in two places.
 
 #### Type Inference
 
@@ -166,14 +166,14 @@ typos in critical places, so I had to use Cardelli's paper to correct them.
 
 @library inherited attribute provides definition types for free identifiers in a term.
 
-Given @library and a term, the algorithm calculates @s and @tau attributes 
+Given @library and a term, the algorithm calculates ``@s`` and ``@tau`` attributes 
 for each definition and (sub)expression.
 
 Since some extra information is required to generate C++ types besides @s and @tau, after
 genuine Damas-Milner-Cardelli inference I do some extra work:
 
-All <code>@s</code> are propagated up and composed to create a giant <code>@finalSubstitution</code> for whole term. 
-This <code>@finalSubstitution</code> is then propagated back down to every subterm.
+All ``@s`` are propagated up and composed to create a giant ``@finalSubstitution`` for whole term. 
+This ``@finalSubstitution`` is then propagated back down to every subterm.
 
-These three values (<code>@s</code>, <code>@tau</code> and <code>@finalSubstitution</code>) are then used to 
+These three values (``@s``, ``@taucode> and ``@finalSubstitution``) are then used to 
 calculate the 4 attributes mentioned in the previous chapter.
