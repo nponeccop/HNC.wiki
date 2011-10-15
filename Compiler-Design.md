@@ -77,13 +77,13 @@ The terms are represented by HN.Intermediate.Root Haskell type.
 
 A little more formally:
 
-term = definition+
-definition = name argument* letin
-letin = let* in
-let = definition
-in = expression
-expression = identifier | application | literal | numeral
-application = expression expression+
+    term = definition+
+    definition = name argument* letin
+    letin = let* in
+    let = definition
+    in = expression
+    expression = identifier | application | literal | numeral
+    application = expression expression+
 
 Notes:
 
