@@ -79,7 +79,7 @@ The terms are represented by HN.Intermediate.Root Haskell type.
 
 A little more formally:
 
-``
+```
 term = definition+
 definition = name argument* letin
 letin = let* in
@@ -87,7 +87,7 @@ let = definition
 in = expression
 expression = identifier | application | literal | numeral
 application = expression expression+
-``
+```
 
 Notes:
 
@@ -141,7 +141,7 @@ With C++ functions it is more complex:
 Function return type and argument types are extracted from
 `@definitionType` (which is always TT for functions) 
 
-``
+```
 template <@contextTemplateArgs>
 struct foo_impl
 {
@@ -155,7 +155,7 @@ returnType foo(arg0type a, arg1type b)
     local impl;
     ...
 }
-``
+```
 
 Note that formal and actual template arguments for `foo_impl` are
 textually the same, so `@contextTemplateArgs` is used in two
