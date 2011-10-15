@@ -2,22 +2,22 @@
 
 The .cabal file contains 7 targets. 3 for HN:
 
-* spl-hnc - command line HN compiler. Consists of command-line handler, HN parser, type checker, optimizer and C++ back-end.
+* **spl-hnc** - command line HN compiler. Consists of command-line handler, HN parser, type checker, optimizer and C++ back-end.
 
-* spl-test-hunit-exe - standalone executable for main test suite. Mostly tests type checker, optimizer and C++ back-end.
+* **spl-test-hunit-exe** - standalone executable for main test suite. Mostly tests type checker, optimizer and C++ back-end.
 
-* spl-tests-adhoc-hn - a deprecated test suite for HN. Contains mostly HN parser tests and a few
+* **spl-tests-adhoc-hn** - a deprecated test suite for HN. Contains mostly HN parser tests and a few
 basic C++ backend tests. Adhoc means HUnit is not used. Tests should be migrated to the main suite.
 
 And 4 for SPL:
 
-* spl-test-hunit - main test suite designed to be run by `cabal test`. Currently broken (builds but doesn't run).
+* **spl-test-hunit** - main test suite designed to be run by `cabal test`. Currently broken (builds but doesn't run).
 
-* spli - "SPL interactive", interpreter and REPL shell for SPL language. Works but deprecated.
+* **spli** - "SPL interactive", interpreter and REPL shell for SPL language. Works but deprecated.
 
-* splm - "SPL mobile". An executable that interprets a fixed SPL program. Works but deprecated.
+* **splm** - "SPL mobile". An executable that interprets a fixed SPL program. Works but deprecated.
 
-* spl-test-adhoc-spl - a deprecated test suite for SPL
+* **spl-test-adhoc-spl** - a deprecated test suite for SPL
 
 SPL stuff should be either thrown away (because it has already been rewritten and
 integrated into HNC, e.g. type checker) or rewritten and integrated into HNC (e.g. SPL parser,
