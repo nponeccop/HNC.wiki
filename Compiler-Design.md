@@ -36,13 +36,13 @@ HN -> CPP scenario, with some rudimentary code for SPL -> CPP scenario.
 
 It consists of:
 
-* command-line handler
-* compiler facade (a set of functions used to run parts of the compiler by both HNC and tests)
-* HN parser
-* type checker 
-* optimizer
-* C++ generator
-* C++ pretty printer
+1. command-line handler
+2. compiler facade (a set of functions used to run parts of the compiler by both HNC and tests)
+3. HN parser
+4. type checker 
+5. optimizer
+6. C++ generator
+7. C++ pretty printer
 
 Data flows from top to bottom in the list.
 
@@ -114,13 +114,13 @@ The rest are either unused or used within SPL.
 * TU is a non-generic type variable
 * TD is an application of a type list to a parametrized type 
 
-`
+```
 type = T string
      | TT type type+
      | TV string
      | TU string
      | TD string type+
-`
+```
 
 #### Representation of Typed Terms
 
@@ -132,13 +132,11 @@ Each (sub)expression in a term has `@templateArguments` local attribute.
 
 They play the following roles generation of C++ variables:
 
-`
+```
 @definitionType foo = bar(baz<@templateArguments>(2, "quux"));
-`
+```
 
-With C++ functions it is more complex:
-
-Function return type and argument types are extracted from
+With C++ functions it is more complex. Function return type and argument types are extracted from
 `@definitionType` (which is always TT for functions) 
 
 ```
