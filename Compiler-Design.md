@@ -1,4 +1,4 @@
-# Compiler Design
+# The HN Compiler Design
 
 ## Cabal Targets
 
