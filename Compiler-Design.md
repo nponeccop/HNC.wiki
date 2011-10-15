@@ -189,3 +189,7 @@ thesis, University of Edinburgh, 1985
 2. Damas, L., and Milner, R. Principal type schemes for functional
 programs. Proceedings of the 9th Annual Symposium on Principles of
 Programming Languages (January 1982), 207-212
+
+3. L.Cardelli, P.Wegner. On understanding types, data abstraction and polymorphism, Computing
+Surveys, Vol 17 n. 4, pp 471-522, December 1985.
+
