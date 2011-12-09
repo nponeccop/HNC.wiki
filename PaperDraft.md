@@ -16,7 +16,7 @@ We plan to implement a modern language suitable for re-engineering legacy C code
 Adoption of advanced languages takes decades. We conjecture that an ability to develop using a new language behind the scene while pretending that an old language was used will help the industry adopt new languages, especially in such conservative communities as C developers.
 
 We believe that an ability to show generated idiomatic code in an old language is crucial for this pretending to be practical. 
-## Difference cannot be big
+## Semantic gap cannot be big
 
 We observe that if a compiler does simple transformations such as changes in type system or syntax, it’s easy to generate idiomatic code.
 
