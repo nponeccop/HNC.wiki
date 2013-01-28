@@ -13,7 +13,7 @@ Incremental re-engineering of legacy systems suffers from slow or coarse-grained
 
 We plan to implement a modern language suitable for re-engineering legacy C code. Many previous attempts have largely failed, but we hope that idiomatic maintainable output C code was the key component those brave people missed.
 ## Language conservatism
-Adoption of advanced languages takes decades. We conjecture that an ability to develop using a new language behind the scene while pretending that an old language was used will help the industry adopt new languages, especially in such conservative communities as C developers.
+Adoption of advanced languages takes decades. We conjecture that an ability to develop using a new language behind the scene while pretending that an old language was used will help the industry adopt new languages, especially in such conservative communities as [C developers](http://damienkatz.net/2013/01/the_unreasonable_effectiveness_of_c.html).
 
 We believe that an ability to show generated idiomatic code in an old language is crucial for this pretending to be practical. 
 ## Semantic gap cannot be big
