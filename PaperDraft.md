@@ -6,7 +6,6 @@ We develop an intermediate high-level language based on macros, type inference a
 Compilers tend to be very large in lines of code. To reduce size, one approach is to reuse an existing compiler by translating the new language into an old language. However, the generated code is usually non-idiomatic and we conjecture that compilers don’t optimize non-idiomatic code well. 
 
 Our goal is to generate idiomatic high-quality programs so the underlying compiler does its best.
-We plan to implement an exascale parallel language on top of a C compiler using this approach.
 ## Software re-engineering
 As software decays, old systems are rewritten using new languages. Incremental approaches, when the system is rewritten piece by piece, have been shown to have advantages over non-incremental ones.
 Incremental re-engineering of legacy systems suffers from slow or coarse-grained interoperation between old and new languages. We conjecture that the best way of language interoperation is through source translation from a new language into idiomatic code in old language.
@@ -21,6 +20,17 @@ We believe that an ability to show generated idiomatic code in an old language i
 We observe that if a compiler does simple transformations such as changes in type system or syntax, it’s easy to generate idiomatic code.
 
 However, if major changes are to be done such as a CPS transform or replacement of garbage collection with manual memory management, it becomes unclear how to get anything that resembles code written by a human.
+## Optimization
+Our experience shows that a shallow almost purely syntactic translation gives poor results, which can be
+significantly improved by an optimizer. 
+
+First, C optimizers are designed to deal primarily with first-order code with few control abstractions. So feeding them with a straightforward translation of functional code gives poor performance.
+
+Second, control abstractions bloat C code. It's the reason why they are not used by humans in the first place. 
+
+So a separate optimization step is necessary. We develop a novel optimizer which preserves identifier and
+improves readability of output code by making it more idiomatic.
+
 ## Intermediate languages
 We take an incremental bottom-up approach to build a language which can be idiomatically translated into C. We plan to develop a sequence of intermediate languages. So far only a prototype of the simplest of the languages is built.
 
@@ -64,4 +74,5 @@ TBD
 ## Future work
 TBD
 ## Selected related works
-TBD
+### PureScript
+### Rust
