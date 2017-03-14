@@ -11,13 +11,14 @@ to remember types of subterms, and optimizer has to construct type annotations.
 - HaXe
 - Vala
 - Felix
-- [Koka](https://koka-lang.github.io/koka/doc/kokaspec.html)
+- [Mercury](https://mercurylang.org/)
 
 ## Without Typed Targets
 
 - Om
 - Rust
 - Typescript
+- [Koka](https://koka-lang.github.io/koka/doc/kokaspec.html)
 
 ## Proof Systems
 
