@@ -17,3 +17,4 @@ In the long run HN0 is going to be only a bottom layer in a full-fledged languag
 - Vala
 - Felix
 - ATS
+- [Futhark](http://futhark-lang.org/docs.html)
