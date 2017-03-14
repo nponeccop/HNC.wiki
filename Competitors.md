@@ -2,20 +2,32 @@
 
 In the long run HN0 is going to be only a bottom layer in a full-fledged language.
 
-- Rust
+## With Typed Targets
+
+The need to have typed targets puts architectural restrictions on type checker and optimizer. The checker has
+to remember types of subterms, and optimizer has to construct type annotations.
+
 - Purescript
-- Om/Exe
 - HaXe
+- Vala
+- Felix
+- [Koka](https://koka-lang.github.io/koka/doc/kokaspec.html)
+
+## Without Typed Targets
+
+- Om
+- Rust
 - Typescript
-- [Koka](https://koka-lang.github.io/koka/doc/kokaspec.html#sec-an-overview-of-koka)
+
+## Proof Systems
+
+- Exe
 - [Ditto](https://github.com/ditto/ditto)
 - [Hubris](https://github.com/hubris-lang/hubris)
 - Idris
 - Agda
 - Coq
 - Lean
-- Vala
-- Felix
 - ATS
 - [Futhark](http://futhark-lang.org/docs.html)
 - [Dedukti](http://dedukti.gforge.inria.fr/)
