@@ -1,8 +1,3 @@
-# Project manifesto
-HN/SPL is a joint project to develop a new kind of compiler which generates human-maintainable programs in common high-level languages from higher level specifications.
-
-While compilers generating high-level code have been around for a long time, they generate obfuscated nonsense incomprehensible by humans, talk less of maintainable.
-
 HN/SPL is a joint project to develop a new kind of compiler which generates human-maintainable programs in common high-level languages from higher level specifications.
 
 While compilers generating high-level code have been around for a long time, they generate obfuscated nonsense incomprehensible by humans, talk less of maintainable.
