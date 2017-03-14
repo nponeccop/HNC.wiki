@@ -23,6 +23,9 @@ to remember types of subterms, and optimizer has to construct type annotations.
 
 ## Proof Systems
 
+These languages represent our final destination. While they direct our development, their
+code generation capabilities can be largely ignored at this early stage.
+
 - Exe
 - [Ditto](https://github.com/ditto/ditto)
 - [Hubris](https://github.com/hubris-lang/hubris)
