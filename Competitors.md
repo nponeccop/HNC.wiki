@@ -12,6 +12,7 @@ to remember types of subterms, and optimizer has to construct type annotations.
 - Vala
 - Felix
 - [Mercury](https://mercurylang.org/)
+- [Futhark](http://futhark-lang.org/docs.html)
 
 ## Without High Level Typed Targets
 
@@ -30,5 +31,4 @@ to remember types of subterms, and optimizer has to construct type annotations.
 - Coq
 - Lean
 - ATS
-- [Futhark](http://futhark-lang.org/docs.html)
 - [Dedukti](http://dedukti.gforge.inria.fr/)
