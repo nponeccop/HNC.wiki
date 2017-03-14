@@ -2,7 +2,7 @@
 
 In the long run HN0 is going to be only a bottom layer in a full-fledged language.
 
-## With Typed Targets
+## With High Level Typed Targets
 
 The need to have typed targets puts architectural restrictions on type checker and optimizer. The checker has
 to remember types of subterms, and optimizer has to construct type annotations.
@@ -13,7 +13,7 @@ to remember types of subterms, and optimizer has to construct type annotations.
 - Felix
 - [Mercury](https://mercurylang.org/)
 
-## Without Typed Targets
+## Without High Level Typed Targets
 
 - Om
 - Rust
