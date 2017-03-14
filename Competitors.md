@@ -18,3 +18,4 @@ In the long run HN0 is going to be only a bottom layer in a full-fledged languag
 - Felix
 - ATS
 - [Futhark](http://futhark-lang.org/docs.html)
+- [Dedukti](http://dedukti.gforge.inria.fr/)
