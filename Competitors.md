@@ -13,6 +13,7 @@ to remember types of subterms, and optimizer has to construct type annotations.
 - Felix
 - [Mercury](https://mercurylang.org/)
 - [Futhark](http://futhark-lang.org/docs.html)
+- [JSCaml](https://github.com/facebookexperimental/JSCaml/)
 
 ## Without High Level Typed Targets
 
