@@ -22,6 +22,7 @@ to remember types of subterms, and optimizer has to construct type annotations.
 - Typescript
 - [Koka](https://koka-lang.github.io/koka/doc/kokaspec.html)
 - [ThinScript](https://github.com/evanw/thinscript)
+- [Roy](http://roy.brianmckenna.org/)
 
 ## Proof Systems
 
