@@ -40,3 +40,7 @@ code generation capabilities can be largely ignored at this early stage.
 - [Dedukti](http://dedukti.gforge.inria.fr/)
 - [pi-forall](https://github.com/sweirich/pi-forall/tree/2014)
 - [sconybeare/mltt](https://github.com/sconybeare/mltt/blob/master/library/MLTT/Infer.hs) - MLTT checker in Haskell
+
+## Unrelated
+
+- [zot_haskell](https://github.com/YoshikuniJujo/zot_haskell) - minimalistic Zot language implemented in Haskell
