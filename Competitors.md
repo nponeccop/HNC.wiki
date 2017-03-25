@@ -14,6 +14,7 @@ to remember types of subterms, and optimizer has to construct type annotations.
 - [Mercury](https://mercurylang.org/)
 - [Futhark](http://futhark-lang.org/docs.html)
 - [JSCaml](https://github.com/facebookexperimental/JSCaml/)
+- [Argile](http://www.nongnu.org/argile/)
 
 
 ## Without High Level Typed Targets
