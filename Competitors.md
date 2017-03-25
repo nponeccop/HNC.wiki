@@ -48,3 +48,4 @@ code generation capabilities can be largely ignored at this early stage.
 
 - [zot_haskell](https://github.com/YoshikuniJujo/zot_haskell) - minimalistic Zot language implemented in Haskell
 - [eolang](https://github.com/yegor256/eo)
+- [Eff](http://www.eff-lang.org/)
