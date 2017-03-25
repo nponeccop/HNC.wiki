@@ -40,6 +40,7 @@ code generation capabilities can be largely ignored at this early stage.
 - [Dedukti](http://dedukti.gforge.inria.fr/)
 - [pi-forall](https://github.com/sweirich/pi-forall/tree/2014)
 - [sconybeare/mltt](https://github.com/sconybeare/mltt/blob/master/library/MLTT/Infer.hs) - MLTT checker in Haskell
+- [F*](https://fstar-lang.org/) - uses an SMT solver to prove static assertions
 
 ## Unrelated
 
