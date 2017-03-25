@@ -15,6 +15,7 @@ to remember types of subterms, and optimizer has to construct type annotations.
 - [Futhark](http://futhark-lang.org/docs.html)
 - [JSCaml](https://github.com/facebookexperimental/JSCaml/)
 
+
 ## Without High Level Typed Targets
 
 - Om
@@ -46,3 +47,4 @@ code generation capabilities can be largely ignored at this early stage.
 ## Unrelated
 
 - [zot_haskell](https://github.com/YoshikuniJujo/zot_haskell) - minimalistic Zot language implemented in Haskell
+- [eolang](https://github.com/yegor256/eo)
