@@ -36,7 +36,7 @@ code generation capabilities can be largely ignored at this early stage.
 - Agda
 - Coq
 - Lean
-- ATS
+- [ATS](http://www.ats-lang.org/) - uses a decidable arithmetic to prove static assertions
 - [Dedukti](http://dedukti.gforge.inria.fr/)
 - [pi-forall](https://github.com/sweirich/pi-forall/tree/2014)
 - [sconybeare/mltt](https://github.com/sconybeare/mltt/blob/master/library/MLTT/Infer.hs) - MLTT checker in Haskell
