@@ -52,3 +52,4 @@ code generation capabilities can be largely ignored at this early stage.
 - [Eff](http://www.eff-lang.org/)
 - [Impala](https://github.com/AnyDSL/impala)
 - [Lol](https://github.com/meatmachine/lol) - Lisp on Erlang
+- [Eta](http://eta-lang.org/) - GHC backend for JVM
