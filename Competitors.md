@@ -53,3 +53,4 @@ code generation capabilities can be largely ignored at this early stage.
 - [Impala](https://github.com/AnyDSL/impala)
 - [Lol](https://github.com/meatmachine/lol) - Lisp on Erlang
 - [Eta](http://eta-lang.org/) - GHC backend for JVM
+- [Ohm](https://github.com/harc/ohm) - Alan Kay's exercise in compact design
