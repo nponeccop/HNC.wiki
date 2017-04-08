@@ -10,7 +10,7 @@ to remember types of subterms, and optimizer has to construct type annotations.
 - Purescript
 - HaXe
 - Vala
-- Felix
+- [Felix](http://felix-lang.org/)
 - [Mercury](https://mercurylang.org/)
 - [Futhark](http://futhark-lang.org/docs.html)
 - [JSCaml](https://github.com/facebookexperimental/JSCaml/)
