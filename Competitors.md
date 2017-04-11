@@ -46,6 +46,7 @@ code generation capabilities can be largely ignored at this early stage.
 - [F*](https://fstar-lang.org/) - uses an SMT solver to prove static assertions
 - [Hoq](https://github.com/valis/hoq) - JetBrains
 - [Cubical](https://github.com/simhu/cubical)
+- [Reliquary](https://github.com/chameco/reliquary) - a dependently typed concatenative languages
 
 ## Unrelated
 
@@ -56,3 +57,4 @@ code generation capabilities can be largely ignored at this early stage.
 - [Lol](https://github.com/meatmachine/lol) - Lisp on Erlang
 - [Eta](http://eta-lang.org/) - GHC backend for JVM
 - [Ohm](https://github.com/harc/ohm) - Alan Kay's exercise in compact design
+- [
