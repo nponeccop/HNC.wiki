@@ -57,4 +57,5 @@ code generation capabilities can be largely ignored at this early stage.
 - [Lol](https://github.com/meatmachine/lol) - Lisp on Erlang
 - [Eta](http://eta-lang.org/) - GHC backend for JVM
 - [Ohm](https://github.com/harc/ohm) - Alan Kay's exercise in compact design
-- [
+- [hakaru](https://github.com/hakaru-dev/hakaru)
+- [latro](https://github.com/Zoetermeer/latro)
