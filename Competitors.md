@@ -26,6 +26,7 @@ to remember types of subterms, and optimizer has to construct type annotations.
 - [ThinScript](https://github.com/evanw/thinscript)
 - [Roy](http://roy.brianmckenna.org/)
 - [Morte](https://github.com/Gabriel439/Haskell-Morte-Library)
+- [Fable](http://fable.io/)
 
 ## Proof Systems
 
