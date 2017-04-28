@@ -27,6 +27,8 @@ to remember types of subterms, and optimizer has to construct type annotations.
 - [Roy](http://roy.brianmckenna.org/)
 - [Morte](https://github.com/Gabriel439/Haskell-Morte-Library)
 - [Fable](http://fable.io/)
+- [Infernu](https://github.com/sinelaw/infernu)
+- [Lasca](https://github.com/nau/lasca-compiler/) 
 
 ## Proof Systems
 
